@@ -17,6 +17,9 @@ if (!isset($_SESSION['user_id'])) {
 </head>
 <body>
     <div class="container">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Google-flutter-logo.png" alt="Flutter Bird" width="100">
+        <p><b>Angel sera del top 1% de los programadores/p></b></p>
+        <p>C.C: 1043649830</p>
         <h1>Bienvenido a tu Panel de Control, <?php echo htmlspecialchars($_SESSION['username']); ?>!</h1>
         <p>Este es un espacio seguro y protegido.</p>
         <a href="api/logout.php" class="logout-btn">Cerrar Sesión</a>
