@@ -19,7 +19,7 @@ try {
         )");
 
         // Inserta un usuario de ejemplo
-        $username_admin = 'admin';
+        $username_admin = 'ElMejorProgramador';
         $password_admin = password_hash('password', PASSWORD_DEFAULT); // Siempre hashea las contraseñas
 
         $stmt = $pdo->prepare("INSERT INTO users (username, password) VALUES (?, ?)");

@@ -10,7 +10,9 @@
     <div class="container">
         <form id="login-form" class="login-form">
             <h1>Iniciar Sesión</h1>
+            <div id="success-message" class="success-message" style="display: none;"></div>
             <div id="error-message" class="error-message"></div>
+            <img id="error-image" src="https://placehold.co/400x200/ff0000/ffffff?text=Error+de+Autenticacion" alt="Error en la autenticación" style="display: none; max-width: 100%; margin-top: 10px;">
             <div class="input-group">
                 <label for="username">Usuario</label>
                 <input type="text" id="username" name="username" required>

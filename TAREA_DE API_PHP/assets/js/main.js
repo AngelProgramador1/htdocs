@@ -18,11 +18,22 @@ document.addEventListener('DOMContentLoaded', function() {
             })
             .then(response => response.json())
             .then(data => {
+                const successMessage = document.getElementById('success-message');
+                const errorImage = document.getElementById('error-image');
+
                 if (data.success) {
-                    window.location.href = 'dashboard.php';
+                    successMessage.textContent = 'Autenticación satisfactoria';
+                    successMessage.style.display = 'block';
+                    errorMessage.style.display = 'none';
+                    errorImage.style.display = 'none';
+                    setTimeout(() => {
+                        window.location.href = 'dashboard.php';
+                    }, 1500); // Redirect after 1.5 seconds
                 } else {
-                    errorMessage.textContent = data.message || 'Ocurrió un error.';
+                    errorMessage.textContent = 'Error en la autenticación';
                     errorMessage.style.display = 'block';
+                    errorImage.style.display = 'block';
+                    successMessage.style.display = 'none';
                 }
             })
             .catch(error => {
